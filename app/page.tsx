@@ -24,6 +24,7 @@ export default function Home() {
         <Button variant="destructive">Delete</Button>
         <Button size="lg">Big Button</Button>
         <Button variant="outline">Outline Button</Button>
+        <Button variant="success">Success Button</Button>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <Card>
             <CardHeader>
